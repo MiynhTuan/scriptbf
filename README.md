@@ -83,3 +83,12 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/hermanos-dev/hermanos
 
 quantum
 loadstring(game:HttpGet("https://raw.githubusercontent.com/flazhy/QuantumOnyx/refs/heads/main/QuantumOnyx.lua"))()
+
+
+auto cybord v3
+getgenv().Settings = {
+ ["Team"] = "Pirates", 
+ ["Max Chests"] = 30,
+ ["Fragments"] = 2500
+}
+loadstring(game:HttpGet("https://raw.githubusercontent.com/godhnam/Script-Free/refs/heads/main/KaitunCyborg.Vip"))()
